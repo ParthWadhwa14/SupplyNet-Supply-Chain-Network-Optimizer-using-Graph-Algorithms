@@ -1,0 +1,58 @@
+```gitignore
+# Compiled executable
+supplynet
+supplynet.exe
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+bin/
+out/
+dist/
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+
+# Generated reports / logs
+*.log
+report.txt
+output.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# macOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux files
+*~
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.code-workspace
+
+# CMake files, if used later
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.cmake
+
+# Local test binaries
+a.out
+main
+test
+```

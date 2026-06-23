@@ -1,0 +1,6 @@
+# Format: BEFORE AFTER
+WarehouseA Hub1
+Hub1 Store3
+Store3 Store4
+WarehouseB Hub2
+Hub2 Store5

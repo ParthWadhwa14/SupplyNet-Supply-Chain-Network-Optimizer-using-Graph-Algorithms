@@ -1,0 +1,14 @@
+# Format: FROM TO COST CAPACITY
+WarehouseA Store1 4 30
+WarehouseA Store2 8 20
+WarehouseA Hub1 5 25
+Hub1 Store3 3 15
+Store1 Store3 2 10
+Store2 Store3 3 25
+Store2 Hub2 6 30
+Hub2 Store4 4 20
+Store3 Store4 7 10
+WarehouseB Hub2 3 40
+WarehouseB Store5 6 35
+Store4 Store5 2 15
+Hub1 WarehouseB 9 20
